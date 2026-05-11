@@ -3,5 +3,5 @@ Opal is discrete event-based simulator that you run on your laptop to simulate w
 
 
 ## Resources 
-  * GitHub issues: [https://github.ibm.com/kvc-storage/opal-sim/issues ](https://github.com/IBM/opal-sim/issues)
+  * GitHub issues: [[https://github.com/IBM/opal-sim/issues ](https://github.com/IBM/opal-sim/issues)](https://github.com/IBM/opal-sim/issues)
 
