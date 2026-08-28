@@ -96,13 +96,15 @@ Timing Calculation section.
 
 ## Porting status
 
-Ported (semantically) from internal commit `c52fbeb` in three commits on
-`port/c52fbeb-llm-inference-migration`:
+Ported (semantically) from internal commit `c52fbeb`, merged to `main` as
+`5fca50c` (fixes #45, #46):
 
 1. `669c3ce` — add the package, unwired.
 2. `f65ab9c` — cut over `environment.py` / `kvc_manager.py` / `vllm_worker.py`.
-3. (pending) delete `opal/config/llm_model.py`; replace `opal/infra/gpu_model.py`
+3. Delete `opal/config/llm_model.py`; replace `opal/infra/gpu_model.py`
    with a re-export shim to `opal.llm_inference.legacy_gpu_model.GPUModel`.
+
+All three steps are complete.
 
 Not carried over: internal repo's `vllm_worker.py` also references an
 `opal.apc_policy` module (GPU prefix-caching admission policy) in the same
